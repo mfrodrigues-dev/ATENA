@@ -1,21 +1,6 @@
-# Ambiente virtual
-.venv/
-venv/
+# Proteção dos bancos locais
+/atena.db
+/database/atena.db
 
-# Python
-__pycache__/
-*.py[cod]
-.pytest_cache/
-
-# Banco de dados
-*.db
-*.sqlite
-*.sqlite3
-
-# Configurações locais
-.env
-.streamlit/secrets.toml
-
-# Arquivos temporários
-.DS_Store
-Thumbs.db
+# Cache do Python
+**/__pycache__/
