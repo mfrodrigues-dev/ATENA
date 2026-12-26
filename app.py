@@ -6,12 +6,22 @@ from datetime import date
 
 import streamlit as st
 
+from database.connection import Base, engine
+from database.models import Task
+
 from modules.tasks.repository import (
     complete_task,
     create_task,
     delete_task,
     get_all_tasks,
 )
+
+
+# ==========================================
+# INICIALIZAÇÃO DO BANCO DE DADOS
+# ==========================================
+
+Base.metadata.create_all(bind=engine)
 
 
 # ==========================================
